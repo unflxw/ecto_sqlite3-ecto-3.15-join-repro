@@ -32,7 +32,7 @@ Ecto 3.15.0, ecto_sqlite3 0.26.0
 
 Ecto 3.15.0 changed the representation of `JoinExpr.on` to an
 `Ecto.Query.BooleanExpr`, as noted in its
-[changelog](https://github.com/elixir-ecto/ecto/blob/v3.15.0/CHANGELOG.md):
+[changelog](https://github.com/elixir-ecto/ecto/blob/main/CHANGELOG.md):
 "Fix subqueries in interpolated join filters (this changes the
 representation of `JoinExpr.on` fields to a `BooleanExpr`)".
 `Connection.join/2` does not match the new shape, so every query with a
